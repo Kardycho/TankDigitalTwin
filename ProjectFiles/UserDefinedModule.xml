@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Module version="1">
+    <Name>TankDigitalTwinUserDefinedModule</Name>
+    <Company></Company>
+    <Version>0.0.0</Version>
+    <MinUpgradableVersion>0.0.0</MinUpgradableVersion>
+    <Binding name="Net" />
+
+    <Namespaces/>
+
+    <Dependencies>
+        <Core version="0.0.0" />
+        <Binding version="0.0.0" />
+        <Module name="FTOptix.HMIProject.Net" version="0.0.0" />
+    </Dependencies>
+
+    <Nodes/>
+
+    <TypeMappings>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="TankDigitalTwin" guid="01a7e8933afd7c95fe894b0859308138" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="TankDigitalTwin" guid="66898673bbfcf0a7fc668c8e3b8008a9" />
+            </TargetType>
+        </TypeMapping>
+    </TypeMappings>
+</Module>

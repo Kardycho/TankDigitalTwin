@@ -1,0 +1,12 @@
+C:\Users\User\Documents\Rockwell Automation\FactoryTalk Optix\Projects\TankDigitalTwin\ProjectFiles\NetSolution\bin\TankDigitalTwin.deps.json
+C:\Users\User\Documents\Rockwell Automation\FactoryTalk Optix\Projects\TankDigitalTwin\ProjectFiles\NetSolution\bin\TankDigitalTwin.dll
+C:\Users\User\Documents\Rockwell Automation\FactoryTalk Optix\Projects\TankDigitalTwin\ProjectFiles\NetSolution\bin\TankDigitalTwin.pdb
+C:\Users\User\Documents\Rockwell Automation\FactoryTalk Optix\Projects\TankDigitalTwin\ProjectFiles\NetSolution\obj\Debug\TankDigitalTwin.csproj.AssemblyReference.cache
+C:\Users\User\Documents\Rockwell Automation\FactoryTalk Optix\Projects\TankDigitalTwin\ProjectFiles\NetSolution\obj\Debug\TankDigitalTwin.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Documents\Rockwell Automation\FactoryTalk Optix\Projects\TankDigitalTwin\ProjectFiles\NetSolution\obj\Debug\TankDigitalTwin.AssemblyInfoInputs.cache
+C:\Users\User\Documents\Rockwell Automation\FactoryTalk Optix\Projects\TankDigitalTwin\ProjectFiles\NetSolution\obj\Debug\TankDigitalTwin.AssemblyInfo.cs
+C:\Users\User\Documents\Rockwell Automation\FactoryTalk Optix\Projects\TankDigitalTwin\ProjectFiles\NetSolution\obj\Debug\TankDigitalTwin.csproj.CoreCompileInputs.cache
+C:\Users\User\Documents\Rockwell Automation\FactoryTalk Optix\Projects\TankDigitalTwin\ProjectFiles\NetSolution\obj\Debug\TankDigitalTwin.dll
+C:\Users\User\Documents\Rockwell Automation\FactoryTalk Optix\Projects\TankDigitalTwin\ProjectFiles\NetSolution\obj\Debug\refint\TankDigitalTwin.dll
+C:\Users\User\Documents\Rockwell Automation\FactoryTalk Optix\Projects\TankDigitalTwin\ProjectFiles\NetSolution\obj\Debug\TankDigitalTwin.pdb
+C:\Users\User\Documents\Rockwell Automation\FactoryTalk Optix\Projects\TankDigitalTwin\ProjectFiles\NetSolution\obj\Debug\ref\TankDigitalTwin.dll
