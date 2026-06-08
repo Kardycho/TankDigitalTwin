@@ -1,0 +1,15 @@
+Name: Zmienne_pomocnicze
+Type: FolderType
+Children:
+- Name: SetPumpFlow
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: SetValvePosition
+  Type: BaseDataVariableType
+  DataType: Float
+- Name: SetAutomaticLevel
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: AutoManual
+  Type: BaseDataVariableType
+  DataType: Boolean

@@ -1,0 +1,5 @@
+Name: Model
+Type: ModelCategoryFolder
+Children:
+- File: Simulator/Simulator.yaml
+- File: Zmienne_pomocnicze/Zmienne_pomocnicze.yaml
